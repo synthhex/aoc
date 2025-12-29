@@ -1,0 +1,6 @@
+# Language Caches
+.cache/
+**/target/
+
+# Puzzle Inputs
+**/*.txt
